@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=42"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pathlab"
+version = "0.1.0"
+description = "Grid path-planning toolkit: BFS, Dijkstra, A* with indexed binary heap"
+requires-python = ">=3.8"
+dependencies = [
+    "matplotlib>=3.5",
+    "numpy>=1.21",
+    "pillow>=9.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pathlab*"]
